@@ -29,7 +29,7 @@
           </v-card-text>
           <v-card-text>
             <h4 style="color: white;">
-              Introduce tus credenciales de MiCAFÉ
+              Introduce tus credenciales de MiCAFE
               <br>
               Estas credenciales son diferentes a las de tu cuenta de institucional.
             </h4>
@@ -91,7 +91,7 @@
 
           <v-card-text>
             <h4 style="color: white;">
-              ¿Aún no tienes cuenta en MiCAFÉ?
+              ¿Aún no tienes cuenta en MiCAFE?
             </h4>
             <v-btn
               color="#fed55e"

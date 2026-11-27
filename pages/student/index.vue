@@ -245,7 +245,7 @@
             </v-icon>
             <div>
               <h3 class="text-h6 font-weight-bold mb-2">
-                Registro de Actividades CAFÉ
+                Registro de Actividades CAFE
               </h3>
               <p class="mb-0">
                 Recuerda registrar todas tus actividades complementarias en el sistema.
