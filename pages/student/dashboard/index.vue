@@ -126,8 +126,8 @@ export default {
         'SOLO SE PERMITEN 2 ARCHIVOS POR ACTIVIDAD',
       filesSizeRule: files =>
         !files ||
-        files.every(file => file.size <= 3 * 1024 * 1024) ||
-        'TAMAÑO MÁXIMO DE 3 MB POR ARCHIVO',
+        files.every(file => file.size <= 5 * 1024 * 1024) ||
+        'TAMAÑO MÁXIMO DE 5 MB POR ARCHIVO',
 
       activePeriodsItems: [],
       exclusiveActivePeriodsItems: [],
